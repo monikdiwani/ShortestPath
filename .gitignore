@@ -1,0 +1,33 @@
+# IntelliJ / Android Studio
+*.iml
+.idea/
+
+# Gradle
+.gradle/
+**/build/
+
+# Local machine config
+local.properties
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Android build artifacts
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Signing / secrets
+*.jks
+*.keystore
+*.p12
+*.pem
+
+# Firebase config (keep local copy, do not publish)
+app/google-services.json
+app/google-services (3).json
+app/google-services*.json
+
+# Misc logs
+*.log

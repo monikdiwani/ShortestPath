@@ -1,0 +1,10 @@
+toml
+# In gradle/libs.versions.toml
+
+[versions]
+# ... other versions
+googleGmsServices = "4.4.2"  # <-- ADD THIS LINE (or a more recent version)
+
+[plugins]
+# ... other plugins
+google-gms-google-services = { id = "com.google.gms.google-services", version.ref = "googleGmsServices" } # <-- ADD THIS LINE

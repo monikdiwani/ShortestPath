@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="login_line">Already have an account? <font color='#3B82F6'>Log in</font></string>
+
+</resources>
